@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Viga&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200&display=swap" rel="stylesheet">
+    <title>Starbucks Grupo 6</title>
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Librería SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+
+    <header>
+        <div class="left-side">
+            <a href="#"> <img src="img/logo.png" alt=""> </a>
+        </div>
+        <div class="right-side">
+            <div class="nav-link-wrapper"> <a href="">Inicio</a></div>
+            <div class="nav-link-wrapper"> <a href="">Menu</a></div>
+            <div class="nav-link-wrapper"> <a href="">Que hay de nuevo</a></div>
+            <div class="nav-link-wrapper"> <a href="">Contacto</a></div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="left-side">
+            <h1>Esto es más que café <br>
+                Esto es <span class="green"> Starbucks </span>
+            </h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit...</p>
+            <!-- Botón con ID para activar el popup -->
+            <a href="#" id="btnAprender">Aprenda más</a>
+        </div>
+        <div class="right-side">
+            <img class="starbucks" src="img/img1.png" alt="Imagen principal">
+            <div class="box">
+                <a href="#"><img class="facebook" src="img/facebook.png" alt=""></a>
+                <a href="#"><img src="img/instagram.png" alt=""></a>
+                <a href="#"><img src="img/twitter.png" alt=""></a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="thumb">
+        <a href="#bottom"><img src="img/thumb1.png" onclick="imgSlider('img/img1.png');"></a>
+        <a href="#bottom"><img src="img/thumb2.png" onclick="imgSlider('img/img2.png');"></a>
+        <a href="#bottom"><img src="img/thumb3.png" onclick="imgSlider('img/img3.png');"></a>
+    </div>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
